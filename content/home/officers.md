@@ -11,14 +11,14 @@ subtitle = ""
 # Advisor box
 # url                 | url to Yu Cai's site, displayed as href attribute in his name's text.
 # headshot            | path to headshot in /static/img/
-[advisor]
+[[advisor]]
   name = "Dr. Yu Cai"
   url = "https://www.mtu.edu/applied-computing/about/faculty/ac-faculty/cai/"
   position = "Associate Dean,<br>College of Computing"
   headshot = "yu_cai.jpg"
   #username = "" # not currently implemented (would Yu Cai even want a profile page on the site?)
 
-[advisor]
+[[advisor]]
   name = "Dr. Bo Chen"
   url = "https://www.mtu.edu/cs/department/people/faculty/chen/"
   position = "Associate Professor,<br>Computer Science"
