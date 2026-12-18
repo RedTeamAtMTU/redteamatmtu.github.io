@@ -34,22 +34,28 @@
 {{ with $page.Params.advisor }}
 <div class="row officers justify-content-center">
   <div class="col-12 text-center mb-3">
-    <h2>Faculty Advisor</h2>
+    <h2>Faculty Advisors</h2>
   </div>
+
+  {{ range . }}
   <div class="col-lg-3 col-sm-6 mb-1 mb-lg-1 px-1" style="max-width: 250px; width: 100%;">
     <div class="position-relative py-3 shadow officers-margin text-center mb-n4">
+
       {{ with .headshot }}
       <div class="officer-headshot mb-2 mx-auto d-flex justify-content-center" style="position: relative; z-index: 1;">
         <img src="/img/{{ . | safeHTML }}" alt="Headshot" class="rounded-circle img-fluid" style="width: 120px; height: 120px; object-fit: cover;">
       </div>
       {{ end }}
+
       <h4 class="mb-1">
         {{ if .url }}<a href="{{ .url | safeHTML }}" style="text-decoration: none;">{{ end }}
         {{ .name | markdownify | emojify }}
         {{ if .url }}</a>{{ end }}
       </h4>
+
       <p class="text-muted mb-0">{{ .position | markdownify | emojify }}</p>
     </div>
   </div>
+  {{ end }}
 </div>
 {{ end }}
